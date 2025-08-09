@@ -1,0 +1,9 @@
+{
+  "install": {
+    "include": ["package.json", "package-lock.json"]
+  },
+  "restart": {
+    "include": ["server.js", "public/**/*"]
+  },
+  "throttle": 100
+}
